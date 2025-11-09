@@ -25,7 +25,6 @@ def get_weather(city: str) -> str:
 
 
 # Create the agent
-# Create the agent
 agent = Agent(
     role="Weather Assistant",
     goal="Find the city in user_message and call get_weather with it.",
